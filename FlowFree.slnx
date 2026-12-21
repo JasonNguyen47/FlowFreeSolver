@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FlowConsole/FlowConsole.csproj" />
+    <Project Path="src/FlowSolver/FlowSolver.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FlowSolver.Tests/FlowSolver.Tests.csproj" />
+  </Folder>
+</Solution>
