@@ -41,6 +41,7 @@ public class Board
   public int[] EndpointOther { get; }
   public char[] ColorLetters { get; }
   public int[] EndpointDistances {get; }
+
   public Board(string[] puzzle) 
   {
     Width = puzzle[0].Length;
@@ -148,6 +149,7 @@ public class State
   public int[] Cells { get; }
   public Dictionary<int, bool> CompletedColors{ get; }
   public const int Empty = 0;
+  public int[] Heads { get; }
 
   public State(Board board)
   { 
@@ -157,6 +159,8 @@ public class State
     Cells = new int[board.Width * board.Height];
     CompletedColors = new Dictionary<int, bool>();
     Array.Fill(Cells, Empty);
+    Heads = new int[2 * (board.EndpointsList.Count + 1)];
+
 
     foreach(var Endpoints in board.EndpointsList)
     {
@@ -169,7 +173,12 @@ public class State
       {
         CompletedColors[Endpoints.Color] = false;
       }
+      Heads[Endpoints.Color * 2] = Endpoints.A;
+      Heads[Endpoints.Color * 2 + 1] = Endpoints.B;
     }
+
+    Heads[0] = -1;
+    Heads[1] = -1;
 
 
 
@@ -196,7 +205,7 @@ public class State
   }
 
   
-  public int FewestValidNeighbors()
+  public int FewestValidNeighborsEndpoints()
   {
     // Returns the cell location of the endpoint with the fewest valid neighbors
     int fewestNeighborCell = -1;
@@ -291,7 +300,7 @@ public class State
         continue;
       } 
 
-      // Add route if it would lead to other endpoint 
+      // Add route if it would lead to other head 
       if (n == Board.EndpointOther[startEndPoint] && !completed)
       {
         count++;
@@ -315,5 +324,31 @@ public class State
 
     return count;
   }
+
+  public int FewestValidNeighborsHeads()
+  {
+    int fewestNeighborHead = -1;
+    int fewestNeighborsCount = int.MaxValue;
+
+    for (int i = 0; i < Heads.Length; i++)
+    {
+      int headCell = Heads[i];
+      if (headCell == -1) {continue; }
+      if (CompletedColors[i >> 1] == true) {continue; }
+
+      int count = CountOpenNeighbor(headCell);
+      // if (count == 0) return ( -2 );
+
+      if (count < fewestNeighborsCount)
+      {
+        fewestNeighborsCount = count;
+        fewestNeighborHead = i;
+      }
+    }
+
+    return fewestNeighborHead; 
+  } 
+
+
 }
 

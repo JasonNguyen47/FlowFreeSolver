@@ -76,28 +76,28 @@ string[] puzzle6 =
 };
 
 
-Base No Updates
+SingleColor No Updates
 puzzle1: Cycles 6509
 puzzle2: cycles 5
 puzzle3: Cycles 67
 puzzle4: Cycles 1263366
 puzzle5: Cycles over 2 Billion - couldn't solve
 
-Base - With Fewest Neighbor Order 
+SingleColor - With Fewest Neighbor Order 
 puzzle1: Cycles 904
 puzzle2: cycles 5
 puzzle3: Cycles 30
 puzzle4: Cycles 993776
 puzzle5: Cycles over 2 Billion - couldn't solve
 
-Base - With Most Neighbor Order 
+SingleColor - With Most Neighbor Order 
 puzzle1: Cycles 19618
 puzzle2: cycles 5
 puzzle3: Cycles 332
 puzzle4: Cycles 4348887
 puzzle5: Cycles over 2 Billion - couldn't solve
 
-Base - With Most Neighbor Order and HasDeadENdSpace
+SingleColor - With Most Neighbor Order and HasDeadENdSpace
 puzzle1: Cycles 105
 puzzle2: cycles 5
 puzzle3: Cycles 27
@@ -105,7 +105,7 @@ puzzle4: Cycles 668
 puzzle5: Cycles 8539773
 puzzle6: Could not solve
 
-Base - With Most Neighbor Order, HasDeadENdSpace, TouchesOwnPath
+SingleColor - With Most Neighbor Order, HasDeadENdSpace, TouchesOwnPath
 puzzle1: Cycles 74
 puzzle2: cycles 5
 puzzle3: Cycles 24
@@ -113,7 +113,7 @@ puzzle4: Cycles 281
 puzzle5: Cycles 45635
 puzzle6: Could not solve
 
-Base - With Most Neighbor Order, HasDeadENdSpace, TouchesOwnPath, AllEndpointsReachable
+SingleColor - With Most Neighbor Order, HasDeadENdSpace, TouchesOwnPath, AllEndpointsReachable
 puzzle1: Cycles 59
 puzzle2: cycles 5
 puzzle3: Cycles 24
@@ -121,7 +121,7 @@ puzzle4: Cycles 212
 puzzle5: Cycles 30761
 puzzle6: Could not solve
 
-Base - Closest Endpoint distance, HasDeadENdSpace, TouchesOwnPath, AllEndpointsReachable
+SingleColor - Closest Endpoint distance, HasDeadENdSpace, TouchesOwnPath, AllEndpointsReachable
 puzzle1: Cycles 31
 puzzle2: cycles 5
 puzzle3: Cycles 22
@@ -130,3 +130,11 @@ puzzle5: Cycles 54305
 puzzle6: Could not solve
 
 
+SearchMultipleColors
+Base No Updates
+puzzle1: Cycles 32
+puzzle2: cycles 6
+puzzle3: Cycles 21
+puzzle4: Cycles 57
+puzzle5: Cycles 25661459
+puzzle6: Could not solve
