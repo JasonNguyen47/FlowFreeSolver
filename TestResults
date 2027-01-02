@@ -138,3 +138,23 @@ puzzle3: Cycles 21
 puzzle4: Cycles 57
 puzzle5: Cycles 25661459
 puzzle6: Could not solve
+
+
+SearchMultipleColors - HasDeadEndSpace (Only Lastest Move)
+puzzle1: Cycles 32
+puzzle2: cycles 6
+puzzle3: Cycles 21
+puzzle4: Cycles 57
+puzzle5: Cycles 159980
+puzzle6: Could not solve after 213000000 cycles
+
+
+SearchMultipleColors - HasDeadEndSpace (Only Lastest Move), TouchesOwnPath
+puzzle1: Cycles 32
+puzzle2: cycles 6
+puzzle3: Cycles 21
+puzzle4: Cycles 57
+puzzle5: Cycles 159980 
+Puzzle5: Cycles 305295
+puzzle6: Could not solve after 213000000 cycles
+

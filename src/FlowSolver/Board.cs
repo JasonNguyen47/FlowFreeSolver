@@ -350,5 +350,12 @@ public class State
   } 
 
 
+  public bool IsHead(int cell)
+  {
+    int color = Cells[cell];
+    return color != Empty && (Heads[color * 2] == cell || Heads[color * 2 + 1] == cell);
+  }
+
+
 }
 

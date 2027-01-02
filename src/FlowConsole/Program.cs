@@ -95,7 +95,7 @@ string[] puzzle6 =
 
 // Solver.Search(State, State.Board.EndpointsList[0].A, 0, ref cycles);
 
-bool solved = MultipleColorSolver.TrySolve(puzzle5, out State? solution);
+bool solved = MultipleColorSolver.TrySolve(puzzle6, out State? solution);
 
 if (solved)
 {
